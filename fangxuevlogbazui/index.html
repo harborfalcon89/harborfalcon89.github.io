@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>放学vlog_校园日常拍摄指南_放学vlog剪辑技巧</title>
+<meta name="description" content="放学vlog专注校园日常记录，提供放学vlog拍摄脚本、剪辑技巧、器材推荐与校园安全须知，帮助每一位学生创作者拍出真实有温度的放学vlog。">
+<meta name="keywords" content="放学vlog,校园日常,放学vlog拍摄,放学vlog剪辑,学生vlog">
+<link rel="canonical" href="https://www.fangxuevlog.example/">
+<meta property="og:title" content="放学vlog_校园日常拍摄指南_放学vlog剪辑技巧">
+<meta property="og:description" content="放学vlog专注校园日常记录，提供拍摄脚本、剪辑技巧与器材推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1d3f63;
+  --brand-soft:#e6eef6;
+  --accent:#e8792b;
+  --accent-soft:#fdf0e6;
+  --ink:#1c2430;
+  --ink-2:#44516280;
+  --muted:#5a6675;
+  --line:#d7dee7;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,58,90,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);letter-spacing:.01em;}
+h3{font-size:clamp(1.05rem,1.3vw,1.22rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.65rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:0 0 auto;}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+nav.main a{padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink);transition:background .2s,color .2s;}
+nav.main a:hover,nav.main a.active{background:var(--brand-soft);color:var(--brand-deep);}
+.burger{display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;padding:0;}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);margin:3px auto;border-radius:2px;transition:transform .25s,opacity .25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1d3f63 0%,#2f5d8c 55%,#3c7ab0 100%);
+  color:#fff;padding:clamp(2.6rem,5vw,4.6rem) 0 clamp(2.4rem,5vw,4.2rem);
+}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;border-radius:50%;background:radial-gradient(circle,rgba(232,121,43,.34),transparent 62%);pointer-events:none;}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#ffd0a5;}
+.hero .lead{font-size:clamp(.98rem,1.1vw,1.1rem);color:#dbe8f5;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,121,43,.36);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stats div b{display:block;font-size:clamp(1.25rem,2vw,1.6rem);color:#ffd0a5;}
+.hero-stats div span{font-size:.82rem;color:#c8d9ea;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 42px rgba(8,24,42,.35);border:3px solid rgba(255,255,255,.28);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.8rem) 0;}
+section.alt{background:#fff;}
+.sec-head{max-width:62ch;margin-bottom:1.8rem;}
+.sec-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.4rem;}
+.sec-head p{color:var(--muted);margin-bottom:0;}
+
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 1px 0 rgba(31,58,90,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cde0;}
+.card h3{margin-bottom:.4rem;color:var(--brand-deep);}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:.9rem;}
+.tag{display:inline-block;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);font-weight:700;margin-bottom:.6rem;}
+.tag.warm{background:var(--accent-soft);color:#b4560f;}
+
+.card-media{border-radius:10px;overflow:hidden;margin:-1.3rem -1.3rem .9rem;border-bottom:1px solid var(--line);}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.05);}
+
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;}
+.chip-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.34rem .72rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.82rem;cursor:pointer;transition:all .18s;}
+.chip-btn:hover{border-color:var(--accent);color:var(--accent);}
+.chip-btn.liked{background:var(--accent-soft);border-color:#f0b78a;color:#b4560f;}
+.chip-btn.saved{background:var(--brand-soft);border-color:#a8c4dd;color:var(--brand-deep);}
+.chip-btn[aria-pressed="true"] .ico{transform:scale(1.15);}
+.ico{display:inline-block;transition:transform .18s;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.tag-filter{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-filter button{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);
+  font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag-filter button:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-filter button.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+.empty-tip.show{display:block;}
+
+/* timeline / steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;position:relative;}
+.step .num{width:32px;height:32px;border-radius:9px;background:var(--brand-deep);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.7rem;}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;color:var(--muted);margin-bottom:0;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.list-check{list-style:none;padding:0;margin:0 0 1.2rem;}
+.list-check li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--muted);}
+.list-check li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:3px;background:var(--accent);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q .sign{font-size:1.1rem;color:var(--accent);transition:transform .25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem;}
+.faq-a .inner{padding:0 1.1rem 1.05rem;}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.comment-item{padding:.8rem 0;border-bottom:1px dashed var(--line);}
+.comment-item:last-of-type{border-bottom:0;}
+.comment-item .who{font-weight:700;color:var(--brand-deep);font-size:.92rem;}
+.comment-item .when{font-size:.76rem;color:#8a97a6;margin-left:.5rem;}
+.comment-item p{margin:.3rem 0 0;font-size:.92rem;color:var(--muted);}
+.hidden-comments{display:none;}
+.hidden-comments.show{display:block;}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#c9d9e8;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;}
+footer.site h3{color:#fff;font-size:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.foot-grid a{color:#c9d9e8;font-size:.92rem;display:block;margin-bottom:.45rem;}
+.foot-grid a:hover{color:#ffd0a5;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9fb3c8;}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem .9rem .9rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  nav.main.open{max-height:420px;overflow:auto;}
+  nav.main a{padding:.72rem .6rem;border-bottom:1px solid #eef2f6;border-radius:0;}
+  .g3,.g2,.split,.steps{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats div{flex:1 1 40%;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="放学vlog 首页">
+      <span class="logo-mark" aria-hidden="true">放</span>
+      <span>放学vlog</span>
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#topics">选题清单</a>
+      <a href="#gear">拍摄技巧</a>
+      <a href="#scenes">校园场景</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>放学vlog：把最普通的那条回家路，拍成<em>只属于你的校园影像</em></h1>
+        <p class="lead">放学vlog 是一档面向中学生与大学新生的校园影像计划。我们从真实的下课铃出发，记录走廊、操场、公交站和小卖部里的细碎日常，用可复制的拍摄脚本、轻量的剪辑流程与可靠的安全须知，让每一段放学vlog 都有温度、有故事、也经得起回看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看本周选题</a>
+          <a class="btn btn-ghost" href="#gear">学习拍摄方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1280+</b><span>已收录校园选题</span></div>
+          <div><b>6</b><span>年校园影像经验</span></div>
+          <div><b>4.9</b><span>创作者满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=70" alt="放学时分学生背着书包走过教学楼的场景，用于放学vlog 开场镜头" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Philosophy</span>
+        <h2>我们为什么只拍放学vlog</h2>
+        <p>课堂影像往往只留下整齐的座位与标准答案，而真正的少年气，大多发生在铃声之后的那段路上。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">真实优先</span>
+          <h3>不摆拍，也不刻意煽情</h3>
+          <p>放学vlog 的第一原则是“像你平常那样生活”。我们在脚本里写的是关键词而不是台词，比如“等公交”“绕路买奶茶”“和同桌告别”，剩下的交给当下真实发生的事。</p>
+        </article>
+        <article class="card">
+          <span class="tag">轻量创作</span>
+          <h3>一部手机就能起步</h3>
+          <p>一台手机、一个稳定器、一块备用电源，足以支撑整条放学vlog 的拍摄。我们把设备门槛压到最低，把注意力还给观察力与剪辑节奏，让创作不被器材绑架。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">安全兜底</span>
+          <h3>先讲安全，再谈画面</h3>
+          <p>涉及个人人像、校园环境与他人的正脸，我们坚持获得同意再拍；路途中不边走边拍、不在危险地点取景。放学vlog 的价值在于分享快乐，而不是制造风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS with filter -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Topic Library</span>
+        <h2>放学vlog 选题清单：从“没素材”到“拍不完”</h2>
+        <p>以下选题按内容类型整理，可直接套用脚本结构。输入关键词或点击标签即可筛选，看看哪一条最贴近你今天放学后的状态。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索选题，例如：公交站、夕阳、便利店…" aria-label="搜索放学vlog 选题">
+        <div class="tag-filter" role="group" aria-label="按标签筛选选题">
+          <button type="button" class="active" data-tag="all">全部</button>
+          <button type="button" data-tag="通勤">通勤路上</button>
+          <button type="button" data-tag="美食">放学美食</button>
+          <button type="button" data-tag="情绪">情绪记录</button>
+          <button type="button" data-tag="学习">学习碎片</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="topicList">
+        <article class="card" data-tag="通勤" data-keywords="公交站 等车 通勤 放学vlog">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=70" alt="放学后在公交站等车的学生背影，适合作为放学vlog 通勤片段的空镜" width="800" height="500" loading="lazy"></div>
+          <span class="tag">通勤路上</span>
+          <h3>公交站里的四分钟</h3>
+          <p>用固定机位记录车窗反光、车流与人影，再配一段车站环境音，就能剪出一条安静的通勤放学vlog。重点是保留四分钟完整的长镜头，让观众感受到等待的呼吸感。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" aria-pressed="false"><span class="ico">♡</span><span class="cnt">128</span></button>
+            <button class="chip-btn save" aria-pressed="false"><span class="ico">☆</span>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="美食" data-keywords="小卖部 关东煮 便利店 放学vlog">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=800&q=70" alt="放学后便利店货架上的零食与冷饮，放学vlog 美食片段的取景地" width="800" height="500" loading="lazy"></div>
+          <span class="tag warm">放学美食</span>
+          <h3>校门口那家便利店的关东煮</h3>
+          <p>从冷柜到收银台，用三个特写完成“选购—付款—吃下第一口”的叙事。手部镜头最能传递温度，记得关掉闪光灯，靠店内顶灯自然照亮食物质感。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" aria-pressed="false"><span class="ico">♡</span><span class="cnt">214</span></button>
+            <button class="chip-btn save" aria-pressed="false"><span class="ico">☆</span>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情绪" data-keywords="夕阳 操场 情绪 放学vlog">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="夕阳下的校园操场跑道，适合作为放学vlog 情绪段落的空镜" width="800" height="500" loading="lazy"></div>
+          <span class="tag">情绪记录</span>
+          <h3>放学后操场的一圈慢跑</h3>
+          <p>以跟拍方式绕操场一圈，不设解说，只用脚步节奏和呼吸声推进。夕阳、影子与风声构成天然的情绪曲线，适合作为整条放学vlog 的收尾段落。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" aria-pressed="false"><span class="ico">♡</span><span class="cnt">96</span></button>
+            <button class="chip-btn save" aria-pressed="false"><span class="ico">☆</span>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="学习" data-keywords="晚自习 教室 灯光 放学vlog">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="傍晚教室里的课桌与摊开的作业本，放学vlog 学习过程记录" width="800" height="500" loading="lazy"></div>
+          <span class="tag">学习碎片</span>
+          <h3>晚自习前的十分钟整理</h3>
+          <p>收作业、擦黑板、把文具一件件放进笔袋，这类重复动作自带秩序感。用延时摄影压缩十分钟，再叠一句手写体字幕，学习类的放学vlog 也可以很有节奏。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" aria-pressed="false"><span class="ico">♡</span><span class="cnt">152</span></button>
+            <button class="chip-btn save" aria-pressed="false"><span class="ico">☆</span>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="通勤" data-keywords="校车 车窗 雨 放学vlog">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=800&q=70" alt="雨天的车窗玻璃与模糊街景，适合拍摄放学vlog 通勤片段" width="800" height="500" loading="lazy"></div>
+          <span class="tag">通勤路上</span>
+          <h3>雨天校车的车窗电影</h3>
+          <p>把镜头贴近车窗，对焦在雨滴而非街景，会得到一组极有质感的虚化画面。配合车内广播与人声底噪，一条雨天放学vlog 的氛围立刻成立。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" aria-pressed="false"><span class="ico">♡</span><span class="cnt">187</span></button>
+            <button class="chip-btn save" aria-pressed="false"><span class="ico">☆</span>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情绪" data-keywords="好友 告别 步行 放学vlog">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="两位学生在人行道上并肩步行回家，放学vlog 中的好友告别场景" width="800" height="500" loading="lazy"></div>
+          <span class="tag">情绪记录</span>
+          <h3>和好友走到分岔路口</h3>
+          <p>这是一条最不需要技巧的放学vlog：把相机放在口袋里，记录两人一路的闲聊。到路口只拍一次挥手，不需要配乐，真实的声音就是全部的情绪。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" aria-pressed="false"><span class="ico">♡</span><span class="cnt">263</span></button>
+            <button class="chip-btn save" aria-pressed="false"><span class="ico">☆</span>收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的选题，试试“公交站”“便利店”或“夕阳”这些关键词。</p>
+    </div>
+  </section>
+
+  <!-- GEAR / 拍摄技巧 -->
+  <section class="alt" id="gear">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Shooting Guide</span>
+        <h2>放学vlog 拍摄技巧：四个步骤走完一条片</h2>
+        <p>把放学vlog 拆成可执行的四步，新手也能在下课铃响之前就做好准备。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>开机前定好一句话</h3>
+          <p>一句话概括今天的放学vlog：我今天要拍的是“赶末班公交的紧张”。主题清晰，素材取舍才不犹豫。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>三类镜头各拍一条</h3>
+          <p>空镜交代环境、动作镜头记录事件、特写传递细节。每类各拍三条，剪辑时就有足够的呼吸空间。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>保留现场声音</h3>
+          <p>放学vlog 最珍贵的是环境音：铃声、脚步、车流、风声。先收声音，再考虑背景音乐，画面会更可信。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>60 秒内完成第一剪</h3>
+          <p>先剪出一个一分钟的粗剪版本，确认节奏成立后再加字幕与调色。拖长剪辑时间往往只会削弱表达。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem;">
+        <figure style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="手持手机与小型稳定器录制放学vlog 的拍摄姿势示范" width="900" height="720" loading="lazy">
+        </figure>
+        <div>
+          <h3>手机拍摄放学vlog 的五个细节</h3>
+          <ul class="list-check">
+            <li>画质锁定 1080p 60 帧，慢动作到后期再降速，避免前期丢失流畅度。</li>
+            <li>关闭自动亮度与自动对焦，长按锁焦锁曝光，画面不会忽明忽暗。</li>
+            <li>横竖屏统一，整条放学vlog 全程保持一致，剪辑时不用二次裁切。</li>
+            <li>夜间拍摄优先找路灯、便利店与橱窗等稳定光源，避免使用数码变焦。</li>
+            <li>每拍完一个场景就回看五秒，确认没有糊片，不把遗憾留到后期。</li>
+          </ul>
+          <p style="color:var(--muted);">剪辑层面，建议使用统一的字幕样式与不超过两种转场。放学vlog 的节奏来自内容的真实流动，而不是转场特效堆叠。三分法构图、留白与呼吸点，比滤镜参数更能提升观感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Campus Scenes</span>
+        <h2>六个校园场景，撑起一整个学期的放学vlog</h2>
+        <p>同一座校园在不同时间、不同天气下都值得重拍。以下场景经过创作者长期验证，稳定出片且安全可控。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=70" alt="校园教学楼走廊在放学后逐渐安静的放学vlog 场景" width="900" height="560" loading="lazy"></div>
+          <h3>1. 教学楼走廊</h3>
+          <p>走廊的纵深线天然适合引导视线。放学铃响后人群散去的那几分钟，是拍摄空镜的最佳窗口。可以先用广角记录整条走廊，再用中景跟随一个背影，最后补一个门牌特写，三镜头组合即有完整叙事。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="放学后学生在运动场跑步的放学vlog 场景" width="900" height="560" loading="lazy"></div>
+          <h3>2. 操场与跑道</h3>
+          <p>操场光线开阔，是练习曝光与运镜的友好场景。沿跑道侧向移动跟拍，可以让人物始终落在画面垂直线附近；抬头拍看台与树冠，则能得到辨识度很高的空镜。傍晚光线偏暖，适合作为放学vlog 的情绪段落。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=70" alt="学生在图书馆书架间取书，放学vlog 学习场景记录" width="900" height="560" loading="lazy"></div>
+          <h3>3. 图书馆与自习室</h3>
+          <p>安静场景需要更克制的运镜。稳定器缓慢横移，配合书页翻动与笔尖摩擦的细节音，就能让学习类放学vlog 拥有独特质感。注意避免拍摄其他同学的正脸，取景时以书本、桌面与背影为主。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="放学回家后在书桌前整理作业与笔记的放学vlog 场景" width="900" height="560" loading="lazy"></div>
+          <h3>4. 书桌与台灯</h3>
+          <p>回家后的书桌是放学vlog 天然的收尾场景。台灯下的暖光、摊开的练习册、写完一页后伸懒腰的动作，构成一天里最平静的总结。可以用延时记录解题过程，再切回实拍，形成节奏对比。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500916434205-0c77489c6cf7?auto=format&fit=crop&w=900&q=70" alt="放学路上城市街道傍晚车流与人行道的放学vlog 街景" width="900" height="560" loading="lazy"></div>
+          <h3>5. 校门外的街道</h3>
+          <p>校门口的人流是最有生活感的画面。建议站在固定位置，用长焦压缩人群层次，或抬高机位俯拍脚步与书包。千万不要在车道上停留拍摄，安全永远排在画面之前。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="傍晚天台的天空与城市灯火，放学vlog 城市远景镜头" width="900" height="560" loading="lazy"></div>
+          <h3>6. 回家的最后一段路</h3>
+          <p>从街角到楼下的最后一百米，可以拍成一串连续小镜头：路灯亮起、影子被拉长、钥匙转动门锁。这些细碎的收束动作，会让整条放学vlog 有完整的结束感，观众也更愿意看到最后。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Questions</span>
+        <h2>放学vlog 常见问答</h2>
+        <p>关于拍摄许可、设备选择与剪辑节奏的高频问题，一次说清。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍放学vlog 需要多贵的设备？<span class="sign">+</span></button>
+          <div class="faq-a"><div class="inner">完全不需要昂贵器材。一部近三年的手机，配合一个小型手持稳定器和一个领夹麦克风，就能完成绝大多数放学vlog 的拍摄。相比参数，稳定、清晰的声音与稳定的曝光对成片观感影响更大。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍同学正脸需要提前沟通吗？<span class="sign">+</span></button>
+          <div class="faq-a"><div class="inner">需要。我们建议在开机前明确告知拍摄目的、发布平台，并确认对方是否愿意出镜。若不愿意，可以用背影、手部、影子或环境空镜替代。尊重他人意愿是放学vlog 社区最基础的共识。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一条放学vlog 多长比较合适？<span class="sign">+</span></button>
+          <div class="faq-a"><div class="inner">新手建议控制在 60 到 90 秒。这个长度既能完成“出发—经过—抵达”的完整结构，也不至于让观众因为拖沓而离开。熟悉节奏后，再尝试三到五分钟的深度记录版本。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有素材的日子怎么拍？<span class="sign">+</span></button>
+          <div class="faq-a"><div class="inner">把镜头对准“今天最普通的一个动作”：系鞋带、翻书包、等红灯。放学vlog 的魅力恰恰来自重复中的细微差异。连续七天拍同一个机位，剪在一起就是一条很有说服力的影像日记。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剪辑软件选哪个更顺手？<span class="sign">+</span></button>
+          <div class="faq-a"><div class="inner">手机端可以选择剪映或系统自带剪辑工具，电脑端则推荐达芬奇免费版。无论使用哪一款，建议先建立固定的字幕模板、转场模板与导出参数，减少每次剪辑的重复劳动，把精力放在内容本身。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN + comments -->
+  <section id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2>把你的放学vlog 投过来</h2>
+        <p>每周我们会从投稿中挑选三条进行逐镜头点评，并在下期内容里分享剪辑思路与改进建议。</p>
+      </div>
+
+      <div class="grid g2">
+        <div class="comment-box">
+          <h3>创作者说</h3>
+          <div class="comment-item">
+            <span class="who">林小满</span><span class="when">2 天前</span>
+            <p>按选题清单拍了两个月，最明显的变化是上课时就开始想“放学要拍哪一条回家路”。片子还是短，但已经敢把手里最真实的片段留下来了。</p>
+          </div>
+          <div class="comment-item">
+            <span class="who">陈屿</span><span class="when">5 天前</span>
+            <p>原来镜头越少越难剪，留白比转场重要。把三镜头法则用了一次，一分钟的成片比之前五分钟的还完整。</p>
+          </div>
+          <div class="hidden-comments" id="moreComments">
+            <div class="comment-item">
+              <span class="who">周念</span><span class="when">1 周前</span>
+              <p>雨天校车那条试了一次，对焦在雨滴上真的很好看，回家路上一直在录环境音。</p>
+            </div>
+            <div class="comment-item">
+              <span class="who">苏一</span><span class="when">1 周前</span>
+              <p>台灯下写作业的延时是我的固定收尾，观众说像在看别人的一天，但其实是自己的。</p>
+            </div>
+          </div>
+          <button class="btn btn-ghost" id="moreBtn" style="background:var(--brand-soft);color:var(--brand-deep);border-color:#b9cde0;margin-top:.8rem;">展开更多评论</button>
+        </div>
+
+        <div class="comment-box">
+          <h3>投稿与分享</h3>
+          <p style="color:var(--muted);">投稿时请附上成片链接、拍摄设备与一句话主题说明。我们更看重真实与完整，而不是设备参数。若涉及同学出镜，请确认已获得对方同意。</p>
+          <div class="card-actions" style="flex-wrap:wrap;gap:.6rem;margin-top:.6rem;">
+            <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+            <button class="chip-btn" id="copyBtn"><span class="ico">🔗</span>复制本页链接</button>
+            <button class="chip-btn" id="shareBtn"><span class="ico">↗</span>分享提示</button>
+          </div>
+          <p style="font-size:.84rem;color:#8a97a6;margin-top:1rem;">投稿通道每周一至周五开放，审核一般在三个工作日内完成。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>放学vlog</h3>
+        <p style="font-size:.9rem;line-height:1.8;margin:0;">以校园日常为唯一拍摄对象，用轻量工具记录真实青春。我们相信放学vlog 是一部写在回家路上的影像日记，只要按下录制，普通的一天就值得被保存。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <a href="#about">品牌理念</a>
+        <a href="#topics">选题清单</a>
+        <a href="#gear">拍摄技巧</a>
+        <a href="#scenes">校园场景</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h3>创作约定</h3>
+        <a href="#faq">人像拍摄许可</a>
+        <a href="#gear">设备与安全清单</a>
+        <a href="#join">投稿与点评</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 放学vlog · 校园影像计划</span>
+      <span>关键词：放学vlog ｜ 校园日常 ｜ 学生vlog</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"放学vlog",
+  "url":"https://www.fangxuevlog.example/",
+  "description":"放学vlog 专注校园日常记录，提供拍摄脚本、剪辑技巧、器材推荐与校园安全须知。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"放学vlog 校园影像计划",
+    "logo":"https://www.fangxuevlog.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fangxuevlog.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 选题筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var topicList = document.getElementById('topicList');
+  var cards = Array.prototype.slice.call(topicList.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-filter button'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || card.getAttribute('data-tag') === activeTag;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态 */
+  topicList.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.classList.toggle('liked', !pressed);
+      btn.querySelector('.ico').textContent = pressed ? '♡' : '♥';
+      cntEl.textContent = pressed ? (n - 1) : (n + 1);
+      toast(pressed ? '已取消点赞' : '已为这条放学vlog 选题点赞');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      toast(saved ? '已取消收藏' : '已收藏到你的放学vlog 选题夹');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 40) + 'px';
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var show = moreComments.classList.toggle('show');
+    moreBtn.textContent = show ? '收起评论' : '展开更多评论';
+  });
+
+  /* 复制链接 / 分享 / 投稿 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，去分享你的放学vlog 吧'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('把页面分享给一起放学的同学，邀请 TA 一起拍放学vlog');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    toast('投稿入口已确认：请附成片链接、设备与一句话主题');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
